@@ -1,0 +1,1 @@
+Font1.display_text = target_scale-scale
